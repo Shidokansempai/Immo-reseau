@@ -107,6 +107,12 @@ Test a posteriori sur l'historique : 3 paris (Zeloro, Keller de l'Iton, Ready St
 Simple gagnant 2 € sur le favori du PMU (le plus joué juste avant le départ), si sa cote est entre 1,5/1 et 6/1. Pas d'obstacles. Aucun autre filtre.
 Raison : c'est la référence de base qu'une méthode doit battre, et sur l'historique elle a fait mieux que mes filtres (favori gagnant ~7 fois sur 17 : Zeloro, Orageux, Kerosen, Keller, Ready Star, Moji de Vandel, Janko Haufor ; rapports approximatifs).
 
+## Budget semaine (à partir du 03/12/2026) : 10 €
+- 5 paris maximum de 2 € (règle v10, simple gagnant sur le favori), 1 par jour au plus.
+- Pas de Quinté, pas d'option Max, pas de recharge en cours de semaine.
+- Les gains sont mis de côté, pas rejoués dans la semaine.
+- Suivi : mise, gain, solde après chaque course.
+
 ## Journal des courses
 
 | Date | Course | Arrivée | Mon prono | Bilan |
