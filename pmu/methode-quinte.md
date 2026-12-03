@@ -100,8 +100,12 @@ Un seul pari : simple gagnant 2 € sur le favori du marché (1er ou 2e de la co
 4. Cote entre 1,5/1 et 6/1.
 Sinon : on passe (ticket fantôme noté). Plus de Quinté/Quarté.
 Suivi : noter aussi le résultat en simple placé pour comparer les deux formules.
-Compteur v9 : 1 pari, 0 gagné (−2 €) ; en placé il aurait gagné.
+Compteur v9 : 2 paris, 0 gagné (−4 €). Les filtres ont écarté 2 favoris gagnants (Moji de Vandel 28/11, Janko Haufor 30/11).
 Test a posteriori sur l'historique : 3 paris (Zeloro, Keller de l'Iton, Ready Star), 3 gagnés — règle construite en connaissant les résultats, donc ce score est trop beau pour être fiable.
+
+## Règle v10 « favori pur » (test officiel à partir du 03/12, v9 gardée en fantôme)
+Simple gagnant 2 € sur le favori du PMU (le plus joué juste avant le départ), si sa cote est entre 1,5/1 et 6/1. Pas d'obstacles. Aucun autre filtre.
+Raison : c'est la référence de base qu'une méthode doit battre, et sur l'historique elle a fait mieux que mes filtres (favori gagnant ~7 fois sur 17 : Zeloro, Orageux, Kerosen, Keller, Ready Star, Moji de Vandel, Janko Haufor ; rapports approximatifs).
 
 ## Journal des courses
 
@@ -120,7 +124,8 @@ Test a posteriori sur l'historique : 3 paris (Zeloro, Keller de l'Iton, Ready St
 | 25/11/2026 | Deauville, Prix de Saint-Céneri-le-Gérei (PSF 1 300 m, handicap 16 partants) | 8-7-1-10-5 | PASSE (aucun cheval à 6 pts). Ticket fantôme : gagnant 6 ; classement 6-16-7-10-1 | Bonne décision de passer : fantôme perdu (6 non placé), Awaiting Christmas (8, corde 15) gagne à ~15/1. 3 de mes 5 dans l'arrivée (7, 1, 10). Observation à suivre (grille gelée) : forme récente 4p2p2p non notée en plat. | Écrans PMU reçus. Max 4 pts : Bourgoin (6, 3e récent sur le parcours), Paintello (16, corde 4, 53,5 kg). IA PMU : 1-10-6-7. Solde PMU 0,09 €. |
 | 26/11/2026 | Vincennes, Prix de Sillé-le-Guillaume (attelé européen 2 850 m GP, 16 partants) | 8-1-7-15-16 | Base Harpy (2), 5-6 pts : simple gagnant 2 € si cote ≥ 3/1. Classement 2-8-1-11-9 | Perdu si joué (−2 €) : Harpy non placé. Ready Star (8) gagne à 1,9 (écarté par le test de value). Oscar Van Halbeek (1, 7/8 indicateurs stats) 2e. Observation : biais favori-outsider, le test « cote ≥ 3/1 » est à réévaluer après 30 courses. | Ready Star (8) favori unanime à ~2,2/1 : échoue au test de value. Jack des Ass (11) : 6 échecs à Vincennes. |
 | 27/11/2026 | Vincennes (nocturne), Prix Ville de Fontenay-sous-Bois (attelé 2 700 m, 14 partants) | 4-8-10-3-14 | Règle v9 remplie : simple gagnant 2 € sur 8 Kiss Me du Livet (1er test v9). Classement 8-5-11-3-4 | v9 : perdu (−2 €), Kiss Me du Livet 2e (placé gagnant). Kunamatata (4, disqualifiée au départ de la réf., 6,9) gagne. 3 de mes 5 dans l'arrivée. | Analyse détaillée : réf. Prix Mercator 30/10, même parcours : 8 (D4, Raffin) gagne, 5 battue après avoir mené, 4 disqualifiée. 8 = 6-7 pts, cote ~3,1/1, mais citée 30/30. 4 : disqualifiée en réf. (−1). |
-| 28/11/2026 | Vincennes, Prix d'Oraison (attelé 2 700 m GP, 16 partants) | à compléter | v9 : PASSE probable. Moji de Vandel (7) disqualifié ses 2 dernières courses (DaDa) ; Martin Dol (10) 4e à sa rentrée. Seul candidat possible : Maestro de Brion (12) si 2e récent à Vincennes 2 700 m et 1er/2e favori. Fantôme : 10-7-12-9-3 | |
+| 28/11/2026 | Vincennes, Prix d'Oraison (attelé 2 700 m GP, 16 partants) | 7-10-5-12-4 | v9 : PASSE. Fantôme : 10-7-12-9-3 | Moji de Vandel (7), écarté pour ses 2 disqualifications, gagne à 3,30 €. Martin Dol 2e. |
 | 29/11/2026 | Auteuil, Prix François de Ganay (obstacles 3 600 m) | à compléter | PASSE (obstacles) | |
-| 29/11/2026 | Toulouse R6C4, Super Pick5 (handicap 1 200 m, très souple) | à compléter | Pick5 déconseillé (sprint handicap). v9 remplie : simple gagnant 2 € sur 3 Souvenir d'Ecajeul (favori ~4,5/1, gagnant sur ce parcours le 26/10). Fantôme Pick5 : 3-4-11-6-5 | |
-| 30/11/2026 | Vincennes, Prix de Meslay du Maine (attelé 2 700 m, 18 partants, 7-8 ans) | à compléter | v9 : PASSE confirmée. Jaifa (5) 7e à Vincennes le 14/11 ; Janko Haufor (15, favori ~4,8/1) 5e à Laval le 1/11 ; Jerzinho Sport (13) 3e à Vincennes le 12/11. Fantôme : 5-15-13-8-9 | |
+| 29/11/2026 | Toulouse R6C4, Super Pick5 (handicap 1 200 m, très souple) | 1-9-6-11-4 | Pick5 déconseillé. v9 : simple gagnant 2 € sur 3 Souvenir d'Ecajeul. Fantôme Pick5 : 3-4-11-6-5 | v9 perdu (−2 €) : Souvenir d'Ecajeul non placé. Mai Dire Mai (7,9/1) gagne. |
+| 30/11/2026 | Vincennes, Prix de Meslay du Maine (attelé 2 700 m, 18 partants, 7-8 ans) | à compléter | v9 : PASSE confirmée. Jaifa (5) 7e à Vincennes le 14/11 ; Janko Haufor (15, favori ~4,8/1) 5e à Laval le 1/11 ; Jerzinho Sport (13) 3e à Vincennes le 12/11. Fantôme : 13-5-15-8-9 | 15-10-14-17-2 : Janko Haufor (15, favori du matin), écarté par v9, gagne. |
+| 03/12/2026 | Vincennes, Prix du Sap (attelé autostart 2 100 m GP, 18 partants, 8-10 ans) | à compléter | v10 : simple gagnant 2 € sur 4 Istoric Mauzun (Bazire, favori ~1,6-2/1) si cote ≥ 1,5/1. v9 : passe (dernière victoire à Lyon). Fantôme : 4-12-6-8-1 | 1er et 2 décembre : arrivées non trouvées. |
