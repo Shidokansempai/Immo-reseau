@@ -1,0 +1,242 @@
+{
+ "v": 1,
+ "name": "Le marché en 45 s",
+ "brand": "immo",
+ "fmt": "9:16",
+ "q": 1,
+ "bpm": 84,
+ "clips": [
+  {
+   "id": "m0",
+   "kind": "slot",
+   "dur": 4,
+   "in": 0,
+   "speed": 1,
+   "fx": "cine",
+   "trans": "cut",
+   "kb": false,
+   "mute": false,
+   "bg": null,
+   "note": "FACE CAMÉRA. Plan poitrine, veste, regard dans l'objectif. Fond : varangue ou bureau sobre. 1 s de silence avant de parler."
+  },
+  {
+   "id": "m1",
+   "kind": "slot",
+   "dur": 4,
+   "in": 0,
+   "speed": 1,
+   "fx": "luxe",
+   "trans": "fade",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "PLAN DE COUPE. Vue aérienne ou en hauteur d'un quartier résidentiel (toits, jardins). Mouvement lent."
+  },
+  {
+   "id": "m2",
+   "kind": "slot",
+   "dur": 4,
+   "in": 0,
+   "speed": 1,
+   "fx": "luxe",
+   "trans": "whip",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "MAISON AVEC KOUR. Travelling lent du portail vers la varangue, lumière de fin d'après-midi (16 h 30 – 17 h 30)."
+  },
+  {
+   "id": "m3",
+   "kind": "slot",
+   "dur": 6,
+   "in": 0,
+   "speed": 1,
+   "fx": "cine",
+   "trans": "zoom",
+   "kb": false,
+   "mute": false,
+   "bg": null,
+   "note": "FACE CAMÉRA, plus près (plan épaules). Ton calme, sourire en coin."
+  },
+  {
+   "id": "m4",
+   "kind": "slot",
+   "dur": 5,
+   "in": 0,
+   "speed": 1,
+   "fx": "luxe",
+   "trans": "fade",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "SAINT-GILLES. Front de mer ou résidence près du lagon, plan large, sans visage reconnaissable."
+  },
+  {
+   "id": "m5",
+   "kind": "slot",
+   "dur": 9,
+   "in": 0,
+   "speed": 1,
+   "fx": "cine",
+   "trans": "zoom",
+   "kb": false,
+   "mute": false,
+   "bg": null,
+   "note": "FACE CAMÉRA, le conseil. Plus serré encore. Ton Specter : posé, sans hésiter."
+  },
+  {
+   "id": "m6",
+   "kind": "slot",
+   "dur": 6,
+   "in": 0,
+   "speed": 1,
+   "fx": "luxe",
+   "trans": "fade",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "PLANS DE COUPE ESTIMATION. Ta main sur un plan cadastral, écran DVF, mètre laser dans une pièce."
+  },
+  {
+   "id": "m7",
+   "kind": "card",
+   "dur": 7,
+   "in": 0,
+   "speed": 1,
+   "fx": "none",
+   "trans": "fade",
+   "kb": false,
+   "mute": false,
+   "bg": null,
+   "title": "LE PRIX DE VOTRE BIEN. PAS D'UNE MOYENNE."
+  }
+ ],
+ "texts": [
+  {
+   "id": "x0",
+   "start": 0,
+   "dur": 4,
+   "text": "Maison ou appartement : presque le même prix au m²",
+   "style": "hook",
+   "anim": "pop",
+   "y": 0.22,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x1",
+   "start": 4,
+   "dur": 4,
+   "text": "≈ 2 900 €/m²",
+   "style": "big",
+   "anim": "pop",
+   "y": 0.42,
+   "size": 0.72,
+   "color": null
+  },
+  {
+   "id": "x2",
+   "start": 4.2,
+   "dur": 3.8,
+   "text": "Médiane DVF · 12 mois à fin juin 2026",
+   "style": "lower",
+   "anim": "slide",
+   "y": 0.82,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x3",
+   "start": 8,
+   "dur": 4,
+   "text": "Sauf qu'avec la maison, il y a la kour.",
+   "style": "sub",
+   "anim": "none",
+   "y": 0.72,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x4",
+   "start": 12,
+   "dur": 6,
+   "text": "Le terrain. La varangue. Le calme. Pour le même mètre carré.",
+   "style": "sub",
+   "anim": "none",
+   "y": 0.72,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x5",
+   "start": 18,
+   "dur": 5,
+   "text": "× 2",
+   "style": "big",
+   "anim": "pop",
+   "y": 0.42,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x6",
+   "start": 18.2,
+   "dur": 4.8,
+   "text": "Saint-Gilles : l'appartement ancien dépasse le double de la médiane de l'île",
+   "style": "lower",
+   "anim": "slide",
+   "y": 0.82,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x7",
+   "start": 23,
+   "dur": 9,
+   "text": "Une moyenne ne vend aucune maison. Votre rue, votre vue, votre DPE, si.",
+   "style": "sub",
+   "anim": "none",
+   "y": 0.72,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x8",
+   "start": 32,
+   "dur": 6,
+   "text": "Estimation sur les ventes réelles de votre quartier",
+   "style": "lower",
+   "anim": "slide",
+   "y": 0.82,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "x9",
+   "start": 38,
+   "dur": 7,
+   "text": "Écrivez « ESTIMATION » en privé",
+   "style": "cta",
+   "anim": "pop",
+   "y": 0.86,
+   "size": 1,
+   "color": null
+  }
+ ],
+ "audio": {
+  "media": null,
+  "name": "",
+  "vol": 0.2,
+  "fin": 0.5,
+  "fout": 2,
+  "clipVol": 1,
+  "offset": 0
+ },
+ "opt": {
+  "mark": true,
+  "progress": true,
+  "markText": "IMMO RÉSEAU · LA RÉUNION",
+  "safe": true
+ },
+ "sample": "Chiffres : médiane DVF à fin juin 2026 (Adrezio) et Perval 2024 (Saint-Gilles). Vérifie-les avant publication."
+}

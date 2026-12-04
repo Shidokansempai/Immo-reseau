@@ -151,7 +151,7 @@ def text_png(x, br, W, H, path, cur_word=None):
             d.text((W / 2, y + 4 * u), l, font=f, fill="#111111" if i % 2 else col, anchor="mm")
     elif st == "big":
         f = font(br["disp"], 190 * u)
-        L = wrap(d, txt.upper(), f, W * 0.9)
+        L = wrap(d, txt if any(ch.isdigit() for ch in txt) else txt.upper(), f, W * 0.9)
         lh = 196 * u
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(sh)
