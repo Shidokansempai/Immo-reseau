@@ -1,0 +1,242 @@
+{
+ "v": 1,
+ "name": "Le marché au Tampon",
+ "brand": "immo",
+ "fmt": "9:16",
+ "q": 1,
+ "bpm": 84,
+ "clips": [
+  {
+   "id": "tp0",
+   "kind": "slot",
+   "dur": 4,
+   "in": 0,
+   "speed": 1,
+   "fx": "cine",
+   "trans": "cut",
+   "kb": false,
+   "mute": false,
+   "bg": null,
+   "note": "FACE CAMÉRA AU TAMPON. Plan poitrine, en extérieur dans les hauts, la pente et la mer floues derrière toi."
+  },
+  {
+   "id": "tp1",
+   "kind": "slot",
+   "dur": 5,
+   "in": 0,
+   "speed": 1,
+   "fx": "luxe",
+   "trans": "fade",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "LE TAMPON VU D'EN HAUT. Depuis les hauts vers la mer et Saint-Pierre, plan large, mouvement lent."
+  },
+  {
+   "id": "tp2",
+   "kind": "slot",
+   "dur": 4,
+   "in": 0,
+   "speed": 1,
+   "fx": "tropical",
+   "trans": "whip",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "MAISON AVEC TERRAIN. Portail, jardin, arbres fruitiers, varangue. Travelling lent, fin d'après-midi."
+  },
+  {
+   "id": "tp3",
+   "kind": "slot",
+   "dur": 4,
+   "in": 0,
+   "speed": 1,
+   "fx": "cine",
+   "trans": "fade",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "LA FRAÎCHEUR DES HAUTS. Brume, Plaine des Cafres ou Bourg-Murat, plan large et calme."
+  },
+  {
+   "id": "tp4",
+   "kind": "slot",
+   "dur": 6,
+   "in": 0,
+   "speed": 1,
+   "fx": "luxe",
+   "trans": "flash",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "SAINT-GILLES. Lagon ou front de mer, résidence, plan large, sans visage reconnaissable."
+  },
+  {
+   "id": "tp5",
+   "kind": "slot",
+   "dur": 9,
+   "in": 0,
+   "speed": 1,
+   "fx": "cine",
+   "trans": "zoom",
+   "kb": false,
+   "mute": false,
+   "bg": null,
+   "note": "FACE CAMÉRA, LE CONSEIL. Plan serré, ton Specter : posé, direct."
+  },
+  {
+   "id": "tp6",
+   "kind": "slot",
+   "dur": 6,
+   "in": 0,
+   "speed": 1,
+   "fx": "luxe",
+   "trans": "whip",
+   "kb": true,
+   "mute": false,
+   "bg": null,
+   "note": "LES QUARTIERS. 3 plans de 2 s : Le Dassy, Trois-Mares, le 14e km (panneau, rue, commerce)."
+  },
+  {
+   "id": "tp7",
+   "kind": "card",
+   "dur": 7,
+   "in": 0,
+   "speed": 1,
+   "fx": "none",
+   "trans": "fade",
+   "kb": false,
+   "mute": false,
+   "bg": null,
+   "title": "LE TAMPON. RUE PAR RUE."
+  }
+ ],
+ "texts": [
+  {
+   "id": "tx0",
+   "start": 0,
+   "dur": 4,
+   "text": "Le Tampon, moitié prix de Saint-Gilles ?",
+   "style": "hook",
+   "anim": "pop",
+   "y": 0.22,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "tx1",
+   "start": 4,
+   "dur": 5,
+   "text": "≈ 2 450 €/m²",
+   "style": "big",
+   "anim": "pop",
+   "y": 0.42,
+   "size": 0.72,
+   "color": null
+  },
+  {
+   "id": "tx2",
+   "start": 4.2,
+   "dur": 4.8,
+   "text": "Maisons au Tampon · ventes et estimations 2025-2026",
+   "style": "lower",
+   "anim": "slide",
+   "y": 0.82,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "tx3",
+   "start": 9,
+   "dur": 8,
+   "text": "Et pour ce prix : du terrain, la fraîcheur des hauts, la vue jusqu'à la mer.",
+   "style": "sub",
+   "anim": "none",
+   "y": 0.72,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "tx4",
+   "start": 17,
+   "dur": 6,
+   "text": "5 581 €/m²",
+   "style": "big",
+   "anim": "pop",
+   "y": 0.42,
+   "size": 0.72,
+   "color": null
+  },
+  {
+   "id": "tx5",
+   "start": 17.2,
+   "dur": 5.8,
+   "text": "Saint-Gilles · appartement ancien (Perval 2024)",
+   "style": "lower",
+   "anim": "slide",
+   "y": 0.82,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "tx6",
+   "start": 23,
+   "dur": 4.5,
+   "text": "Mais au Tampon aussi, tout dépend du quartier.",
+   "style": "sub",
+   "anim": "none",
+   "y": 0.72,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "tx6b",
+   "start": 27.5,
+   "dur": 4.5,
+   "text": "Le Dassy, Trois-Mares, le 14e : pas le même prix.",
+   "style": "sub",
+   "anim": "none",
+   "y": 0.72,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "tx7",
+   "start": 32,
+   "dur": 6,
+   "text": "Votre prix se calcule rue par rue. Pas sur une moyenne.",
+   "style": "sub",
+   "anim": "none",
+   "y": 0.72,
+   "size": 1,
+   "color": null
+  },
+  {
+   "id": "tx8",
+   "start": 38,
+   "dur": 7,
+   "text": "Écrivez « TAMPON » en privé",
+   "style": "cta",
+   "anim": "pop",
+   "y": 0.86,
+   "size": 1,
+   "color": null
+  }
+ ],
+ "audio": {
+  "media": null,
+  "name": "",
+  "vol": 0.2,
+  "fin": 0.5,
+  "fout": 2,
+  "clipVol": 1,
+  "offset": 0
+ },
+ "opt": {
+  "mark": true,
+  "progress": true,
+  "markText": "IMMO RÉSEAU · LE TAMPON",
+  "safe": true
+ },
+ "sample": "Chiffres : maisons au Tampon ≈ 2 450 €/m² (Immo-data août 2026, Netvendeur mars 2026, DVF 2024-2025 via Immobilier Closer) ; Saint-Gilles : Perval 2024. Vérifie avant publication."
+}
