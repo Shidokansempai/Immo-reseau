@@ -113,6 +113,7 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 - Les gains sont mis de côté, pas rejoués dans la semaine.
 - Suivi : mise, gain, solde après chaque course.
 - 03/12 : −2 € +~6 € (Istoric Mauzun) → budget restant 8 €, gains mis de côté ~6 €.
+- 04/12 : Quinté 5-3-8-16-13 joué (hors protocole) → perdu, −2 € → budget restant 6 €.
 
 ## Journal des courses
 
