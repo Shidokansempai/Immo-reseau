@@ -114,6 +114,8 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 - Suivi : mise, gain, solde après chaque course.
 - 03/12 : −2 € +~6 € (Istoric Mauzun) → budget restant 8 €, gains mis de côté ~6 €.
 - 04/12 : Quinté 5-3-8-16-13 joué (hors protocole) → perdu, −2 € → budget restant 6 €.
+- 09/12 : v10 Klass Haufor gagné (+~10,40 €) → budget restant 4 €, gains mis de côté ~16 €.
+- Compteur v10 : 2 paris, 2 gagnés (Istoric Mauzun 03/12, Klass Haufor 09/12).
 
 ## Journal des courses
 
@@ -138,4 +140,5 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 | 30/11/2026 | Vincennes, Prix de Meslay du Maine (attelé 2 700 m, 18 partants, 7-8 ans) | à compléter | v9 : PASSE confirmée. Jaifa (5) 7e à Vincennes le 14/11 ; Janko Haufor (15, favori ~4,8/1) 5e à Laval le 1/11 ; Jerzinho Sport (13) 3e à Vincennes le 12/11. Fantôme : 13-5-15-8-9 | 15-10-14-17-2 : Janko Haufor (15, favori du matin), écarté par v9, gagne. |
 | 03/12/2026 | Vincennes, Prix du Sap (attelé autostart 2 100 m GP, 18 partants, 8-10 ans) | 4-12-6-11-8 | v10 : simple gagnant 2 € sur 4 Istoric Mauzun (Bazire, favori ~1,6-2/1) si cote ≥ 1,5/1. v9 : passe (dernière victoire à Lyon). Quinté plaisir (hors protocole) : 4-12-6-11-9 (11 Laredo Boko 3e et 9 Cool Kronos 4e le 26/11 à Vincennes). Fantôme : 4-12-6-8-1 | v10 GAGNÉ : Istoric Mauzun ~2/1 (≈ 6 € pour 2 €). Quinté plaisir 4-12-6-11-9 = les 4 premiers → Bonus 4 (désordre seulement 5,60 €, bonus faible). Laredo Boko (réf. 26/11) 4e. |
 | 04/12/2026 | Vincennes (nocturne), Prix Aglaja (attelé européen 2 850 m, 16 partants) | 3-15-1-11-6 | v10 : gagnant 2 € sur le favori PMU si rapport 2,5-7. Quinté plaisir donné : 5-3-8-16-13 | Quinté perdu (seul le 3). Gasparito (3) gagne à ~9,3 : il n'était plus favori au départ. v10 probablement perdu si joué sur le favori final (à confirmer avec l'utilisateur). Outsiders 15, 1, 11, 6 introuvables. |
-| 09/12/2026 | Vincennes, Prix de Portbail (attelé 2 100 m, 13 partants, NP 12) | à compléter | v10 : simple gagnant 2 € sur 9 Klass Haufor (favori ~5,2/1, Thomain / Bigeon) si rapport 2,5-7. Pas de Quinté. Classement suivi : 9-2-4-8-10 | Musique Da0a0a0a malgré son statut de favori ; écurie Bigeon gagnante le 30/11 (Janko Haufor). |
+| 09/12/2026 | Vincennes, Prix de Portbail (attelé 2 100 m, 13 partants, NP 12) | 9-3-10-8-14 | v10 : simple gagnant 2 € sur 9 Klass Haufor (favori ~5,2/1, Thomain / Bigeon) si rapport 2,5-7. Pas de Quinté. Classement suivi : 9-2-4-8-10 | Musique Da0a0a0a malgré son statut de favori ; écurie Bigeon gagnante le 30/11 (Janko Haufor). v10 GAGNÉ : Klass Haufor 4,2/1 (≈ 10,40 € pour 2 €). |
+| 10/12/2026 | Vincennes, Prix Jean Boillereau (attelé) | à compléter | v10 : simple gagnant 2 € sur le favori PMU (probablement 3 Jilord Viva ~3/1) si rapport 2,5-7. Suivi : 3-9-12-10-7 | Kuiper (9) 4e du Prix de Bretagne ; Chitchat (10) 3e et Indy Rock (7) 1er le 23/11. |
