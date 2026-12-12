@@ -113,7 +113,7 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 - Les gains sont mis de côté, pas rejoués dans la semaine.
 - Suivi : mise, gain, solde après chaque course.
 - 03/12 : −2 € +~6 € (Istoric Mauzun) → budget restant 8 €, gains mis de côté ~6 €.
-- 04/12 : Quinté 5-3-8-16-13 joué (hors protocole) → perdu, −2 € → budget restant 6 €.
+- 04/12 : Quinté 5-3-8-16-13 (fantôme, hors protocole) → perdu, −2 € fictifs → budget restant 6 €.
 - 09/12 : v10 Klass Haufor gagné (+~10,40 €) → budget restant 4 €, gains mis de côté ~16 €.
 - 10/12 : v10 Jilord Viva perdu (−2 €) → budget restant 2 €.
 - 11/12 : v10 Don't Shut Me Down gagné (+~9,80 €) → budget de la semaine épuisé (10 € joués), gains ~26 €.
