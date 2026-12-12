@@ -118,6 +118,7 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 - 10/12 : v10 Jilord Viva perdu (−2 €) → budget restant 2 €.
 - 11/12 : v10 Don't Shut Me Down gagné (+~9,80 €) → budget de la semaine épuisé (10 € joués), gains ~26 €.
 - Compteur v10 : 4 paris, 3 gagnés (Istoric Mauzun, Klass Haufor, Don't Shut Me Down), ≈ 26 € récupérés pour 8 € → ≈ +18 € net (fictif).
+- 12/12 : v10 Guglielmo Jet 3e → −2 € fictifs. Compteur v10 : 5 paris, 3 gagnés, ≈ +16 € fictifs.
 - Critère de passage en argent réel : 20 paris v10 fantômes avec un solde positif.
 
 ## Journal des courses
@@ -146,4 +147,4 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 | 09/12/2026 | Vincennes, Prix de Portbail (attelé 2 100 m, 13 partants, NP 12) | 9-3-10-8-14 | v10 : simple gagnant 2 € sur 9 Klass Haufor (favori ~5,2/1, Thomain / Bigeon) si rapport 2,5-7. Pas de Quinté. Classement suivi : 9-2-4-8-10 | Musique Da0a0a0a malgré son statut de favori ; écurie Bigeon gagnante le 30/11 (Janko Haufor). v10 GAGNÉ : Klass Haufor 4,2/1 (≈ 10,40 € pour 2 €). |
 | 10/12/2026 | Vincennes, Prix Jean Boillereau (attelé) | 9-8-7-10-12 | v10 : simple gagnant 2 € sur le favori PMU (probablement 3 Jilord Viva ~3/1) si rapport 2,5-7. Suivi : 3-9-12-10-7 | Kuiper (9) 4e du Prix de Bretagne ; Chitchat (10) 3e et Indy Rock (7) 1er le 23/11. v10 PERDU : Jilord Viva (favori 3,9) non placé. Kuiper gagne (~5,5) ; Indy Rock 3e, Chitchat 4e : nos chevaux « connus » ont tenu. |
 | 11/12/2026 | Deauville (nocturne), Prix de Barneville (PSF 3 400 m, 16 partants) | 1-9-14-16-6 | v10 : dernier pari de la semaine, gagnant 2 € sur le favori PMU (probablement 1 Don't Shut Me Down ~5/1) si rapport 2,5-7. Suivi : 1-13-5-6-7 | DSMD 2e et Dempy 4e du Prix Sagaro (08/11), suivi par nous. v10 GAGNÉ : Don't Shut Me Down ~4,9 (≈ 9,80 € pour 2 €). |
-| 12/12/2026 | Vincennes, Prix Octave Douesnel (attelé, 16 partants) | à compléter | v10 : gagnant 2 € sur le favori PMU (probablement 15 Guglielmo Jet) si rapport 2,5-7, pris sur les gains. Suivi : 15-11-14-5-10 | |
+| 12/12/2026 | Vincennes, Prix Octave Douesnel (Gr. II attelé 2 700 m, 16 partants) | 14-11-15-16-8 | v10 : gagnant 2 € sur le favori PMU (probablement 15 Guglielmo Jet) si rapport 2,5-7, pris sur les gains. Suivi : 15-11-14-5-10 | v10 fantôme PERDU : Guglielmo Jet (15) 3e. Maître Jacques (14) gagne. Mes 3 premiers du suivi = les 3 premiers de l'arrivée (tiercé désordre). |
