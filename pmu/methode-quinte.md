@@ -107,7 +107,7 @@ Test a posteriori sur l'historique : 3 paris (Zeloro, Keller de l'Iton, Ready St
 Simple gagnant 2 € sur le favori du PMU (le plus joué juste avant le départ), si sa cote est entre 1,5/1 et 6/1. Pas d'obstacles. Aucun autre filtre.
 Raison : c'est la référence de base qu'une méthode doit battre, et sur l'historique elle a fait mieux que mes filtres (favori gagnant ~7 fois sur 17 : Zeloro, Orageux, Kerosen, Keller, Ready Star, Moji de Vandel, Janko Haufor ; rapports approximatifs).
 
-## Budget semaine (à partir du 03/12/2026) : 10 €
+## Budget semaine (à partir du 03/12/2026) : 10 € — EN TICKETS FANTÔMES (aucun argent réel joué, précisé par l'utilisateur le 12/12)
 - 5 paris maximum de 2 € (règle v10, simple gagnant sur le favori), 1 par jour au plus.
 - Pas de Quinté, pas d'option Max, pas de recharge en cours de semaine.
 - Les gains sont mis de côté, pas rejoués dans la semaine.
@@ -117,7 +117,8 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 - 09/12 : v10 Klass Haufor gagné (+~10,40 €) → budget restant 4 €, gains mis de côté ~16 €.
 - 10/12 : v10 Jilord Viva perdu (−2 €) → budget restant 2 €.
 - 11/12 : v10 Don't Shut Me Down gagné (+~9,80 €) → budget de la semaine épuisé (10 € joués), gains ~26 €.
-- Compteur v10 : 4 paris, 3 gagnés (Istoric Mauzun, Klass Haufor, Don't Shut Me Down), ≈ 26 € récupérés pour 8 € → ≈ +18 € net.
+- Compteur v10 : 4 paris, 3 gagnés (Istoric Mauzun, Klass Haufor, Don't Shut Me Down), ≈ 26 € récupérés pour 8 € → ≈ +18 € net (fictif).
+- Critère de passage en argent réel : 20 paris v10 fantômes avec un solde positif.
 
 ## Journal des courses
 
