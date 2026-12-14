@@ -119,6 +119,7 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 - 11/12 : v10 Don't Shut Me Down gagné (+~9,80 €) → budget de la semaine épuisé (10 € joués), gains ~26 €.
 - Compteur v10 : 4 paris, 3 gagnés (Istoric Mauzun, Klass Haufor, Don't Shut Me Down), ≈ 26 € récupérés pour 8 € → ≈ +18 € net (fictif).
 - 12/12 : v10 Guglielmo Jet 3e → −2 € fictifs. Compteur v10 : 5 paris, 3 gagnés, ≈ +16 € fictifs.
+- 13/12 : v10 Idao de Tillard gagné (+9,60 €). Compteur v10 : 6 paris, 4 gagnés, ≈ 35,80 € récupérés pour 12 € → ≈ +24 € fictifs.
 - Critère de passage en argent réel : 20 paris v10 fantômes avec un solde positif.
 
 ## Journal des courses
@@ -148,4 +149,5 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 | 10/12/2026 | Vincennes, Prix Jean Boillereau (attelé) | 9-8-7-10-12 | v10 : simple gagnant 2 € sur le favori PMU (probablement 3 Jilord Viva ~3/1) si rapport 2,5-7. Suivi : 3-9-12-10-7 | Kuiper (9) 4e du Prix de Bretagne ; Chitchat (10) 3e et Indy Rock (7) 1er le 23/11. v10 PERDU : Jilord Viva (favori 3,9) non placé. Kuiper gagne (~5,5) ; Indy Rock 3e, Chitchat 4e : nos chevaux « connus » ont tenu. |
 | 11/12/2026 | Deauville (nocturne), Prix de Barneville (PSF 3 400 m, 16 partants) | 1-9-14-16-6 | v10 : dernier pari de la semaine, gagnant 2 € sur le favori PMU (probablement 1 Don't Shut Me Down ~5/1) si rapport 2,5-7. Suivi : 1-13-5-6-7 | DSMD 2e et Dempy 4e du Prix Sagaro (08/11), suivi par nous. v10 GAGNÉ : Don't Shut Me Down ~4,9 (≈ 9,80 € pour 2 €). |
 | 12/12/2026 | Vincennes, Prix Octave Douesnel (Gr. II attelé 2 700 m, 16 partants) | 14-11-15-16-8 | v10 : gagnant 2 € sur le favori PMU (probablement 15 Guglielmo Jet) si rapport 2,5-7, pris sur les gains. Suivi : 15-11-14-5-10 | v10 fantôme PERDU : Guglielmo Jet (15) 3e. Maître Jacques (14) gagne. Mes 3 premiers du suivi = les 3 premiers de l'arrivée (tiercé désordre). |
-| 13/12/2026 | Vincennes, Prix du Bourbonnais – Amérique Races Q2 (attelé, 18 partants) | à compléter | v10 fantôme : gagnant 2 € sur le favori PMU (probablement 18 Idao de Tillard) si rapport 2,5-7. Suivi : 18-10-8-14-9 | Chevaux connus : Keep Going (8) 3e du Prix de Bretagne 22/11 ; Lombok Jiel (10) 2e du Marcel Laurent 12/11 puis non placé au Bretagne. |
+| 13/12/2026 | Vincennes, Prix du Bourbonnais – Amérique Races Q2 (attelé, 18 partants) | 18-10-3-7-2 | v10 fantôme : gagnant 2 € sur le favori PMU (probablement 18 Idao de Tillard) si rapport 2,5-7. Suivi : 18-10-8-14-9 | Chevaux connus : Keep Going (8) 3e du Prix de Bretagne 22/11 ; Lombok Jiel (10) 2e du Marcel Laurent 12/11 puis non placé au Bretagne. v10 fantôme GAGNÉ : Idao de Tillard 4,80 € (≈ 9,60 € pour 2 €). Lombok Jiel 2e. |
+| 14/12/2026 | Chantilly, Prix de la Piste des Lions (PSF 1 600 m, 16 partants) | à compléter | v10 fantôme : gagnant 2 € sur le favori PMU au départ (Olympic Message ~2,7/1, Ferrari Fever ou Libeccio Wind selon les sources) si rapport 2,5-7. Suivi : 1-4-3-16-14 | |
