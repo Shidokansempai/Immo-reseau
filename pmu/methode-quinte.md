@@ -121,6 +121,8 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 - 12/12 : v10 Guglielmo Jet 3e → −2 € fictifs. Compteur v10 : 5 paris, 3 gagnés, ≈ +16 € fictifs.
 - 13/12 : v10 Idao de Tillard gagné (+9,60 €). Compteur v10 : 6 paris, 4 gagnés, ≈ 35,80 € récupérés pour 12 € → ≈ +24 € fictifs.
 - 14/12 : v10 Olympic Message 2e → −2 €. Compteur v10 : 7 paris, 4 gagnés, ≈ +22 € fictifs. (15/12 Pau non suivi.)
+- 16/12 : v10 Just du Châtelet 2e → −2 €. Compteur v10 : 8 paris, 4 gagnés, ≈ +20 € fictifs.
+- Argent réel : 16/12 Quinté 2 € perdu.
 - Critère de passage en argent réel : 20 paris v10 fantômes avec un solde positif.
 
 ## Journal des courses
@@ -152,4 +154,5 @@ Raison : c'est la référence de base qu'une méthode doit battre, et sur l'hist
 | 12/12/2026 | Vincennes, Prix Octave Douesnel (Gr. II attelé 2 700 m, 16 partants) | 14-11-15-16-8 | v10 : gagnant 2 € sur le favori PMU (probablement 15 Guglielmo Jet) si rapport 2,5-7, pris sur les gains. Suivi : 15-11-14-5-10 | v10 fantôme PERDU : Guglielmo Jet (15) 3e. Maître Jacques (14) gagne. Mes 3 premiers du suivi = les 3 premiers de l'arrivée (tiercé désordre). |
 | 13/12/2026 | Vincennes, Prix du Bourbonnais – Amérique Races Q2 (attelé, 18 partants) | 18-10-3-7-2 | v10 fantôme : gagnant 2 € sur le favori PMU (probablement 18 Idao de Tillard) si rapport 2,5-7. Suivi : 18-10-8-14-9 | Chevaux connus : Keep Going (8) 3e du Prix de Bretagne 22/11 ; Lombok Jiel (10) 2e du Marcel Laurent 12/11 puis non placé au Bretagne. v10 fantôme GAGNÉ : Idao de Tillard 4,80 € (≈ 9,60 € pour 2 €). Lombok Jiel 2e. |
 | 14/12/2026 | Chantilly, Prix de la Piste des Lions (PSF 1 600 m, 16 partants) | 1-3-9-5-16 | v10 fantôme : gagnant 2 € sur le favori PMU au départ (Olympic Message ~2,7/1, Ferrari Fever ou Libeccio Wind selon les sources) si rapport 2,5-7. Suivi : 1-4-3-16-14 | Ferrari Fever (1, invaincu sur le parcours, 5,8/1) gagne ; Olympic Message (5,6/1, plus petite cote connue) 2e → v10 fantôme compté perdu (−2 €), favori exact au départ non confirmé. |
-| 16/12/2026 | Vincennes, Prix Poitou-Charentes (attelé, 14 partants) | à compléter | v10 fantôme : gagnant 2 € sur le favori PMU (probablement 9 Jizou d'Etang ~3/1). Quinté plaisir 2 € proposé : 9-3-12-4-5 | Chevaux connus : Janko Haufor (3) gagnant le 30/11 ici ; Homard Land (12) 2e le 23/11 ici. |
+| 16/12/2026 | Vincennes, Prix Poitou-Charentes (attelé, 14 partants) | 14-4-3-13-9 | v10 fantôme : gagnant 2 € sur le favori PMU (probablement 9 Jizou d'Etang ~3/1). Quinté plaisir 2 € proposé : 9-3-12-4-5 | Chevaux connus : Janko Haufor (3) gagnant le 30/11 ici ; Homard Land (12) 2e le 23/11 ici. Quinté 9-3-12-4-5 JOUÉ EN RÉEL : perdu (−2 €), 3 chevaux sur 5 mais pas les 3 premiers. v10 fantôme perdu : Just du Châtelet (favori 3,7/1) 2e. Idylle Express (14, 10/1, Bazire) gagne ; Ibiza Bella 4e. |
+| 17/12/2026 | Vincennes, Prix de Roanne (attelé) | à compléter | v10 fantôme : gagnant 2 € sur le favori PMU (probablement 7 Lindir ~4/1) si rapport 2,5-7. Suivi : 7-5-3-1-4 | |
